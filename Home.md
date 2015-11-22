@@ -1,3 +1,3 @@
 Welcome to the LangtonsAnt wiki!
 
-[[LangtonsAnt/Langtons_Ant_Screen1.png]]
+![Image Alt](https://github.com/qualitydixon/LangtonsAnt/Langtons_Ant_Screen1.png)
